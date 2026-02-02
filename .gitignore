@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large source textures (compressed versions are in public/textures/)
+/asphalt.png
+/buildings.png
+/grass.png
+/road.png
+/sidewalk.png
+/wall.png
+
+# Source 3D files (exported versions are in public/models/)
+/CatRun_1.fbx
+/Running*.fbx
+/*.mb
+/*.ma
+/realistic_cat_3d_model.glb
+/textured_mesh*.glb
+/textured_mesh*.jpg
+/*.webp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Additional source files
+/*.zip
+/*.mtl
+/*.obj
+/textured_mesh_34_baseColor_2.png
